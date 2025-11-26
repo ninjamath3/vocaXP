@@ -1,0 +1,8 @@
+atténuation: les couleurs deviennent plus transparentes
+
+back : retour à la dernière page consultée par l'utilisateur
+
+citation: une citation apparaît à l'écran
+
+malus: le joueur perd des IS
+
